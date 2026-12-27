@@ -4,6 +4,8 @@ A public-source, five-minute presenter guide with six timed steps, a bounded rea
 
 This site-only release contains the web guide and presenter notes, with no PowerPoint file.
 
+[Open the live demo](https://sueslam.github.io/copilot-automations-v2/) | [Public repository](https://github.com/sueslam/copilot-automations-v2)
+
 Open `index.html` in a browser, or use this repository's GitHub Pages deployment. No installation, account, API, analytics or local server is required. The guide does not create or run automations. Actual product demonstrations require a separately authorized environment.
 
 The six steps total exactly 300 seconds. Preparation, deeper reference and Q&A are outside the timer. Press **T** to start/pause; use **Reset** for a fresh rehearsal. Checks and appearance are kept only in browser storage; timer state is temporary.
